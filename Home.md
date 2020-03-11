@@ -1,6 +1,7 @@
 ## open, read의 개념
 [open](https://sonseungha.tistory.com/277?category=476793) <br>
-[read](https://sonseungha.tistory.com/279)
+[read](https://sonseungha.tistory.com/279) <br>
+https://12bme.tistory.com/211?category=753165 --> 저수준 파일 입출력(open, read, fd, fd max 등)
 
 ## gcc 컴파일 옵션(-D BUFFER_SIZE)
 https://jangpd007.tistory.com/220
