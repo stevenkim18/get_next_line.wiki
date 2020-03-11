@@ -3,3 +3,6 @@
 [read](https://sonseungha.tistory.com/279)
 ## gcc 컴파일 옵션(-D BUFFER_SIZE)
 https://jangpd007.tistory.com/220
+## 파일디스크립터(fd)
+http://noplanlife.com/?p=1211 <br>
+https://dev-ahn.tistory.com/m/96
