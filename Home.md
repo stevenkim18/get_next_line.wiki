@@ -6,3 +6,5 @@ https://jangpd007.tistory.com/220
 ## 파일디스크립터(fd)
 http://noplanlife.com/?p=1211 <br>
 https://dev-ahn.tistory.com/m/96
+### fd의 최대 갯수는(열 수 있는 파일 개수)
+590432
