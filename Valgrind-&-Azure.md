@@ -6,3 +6,11 @@
 ### 대학교 계정으로 Azure for Student 계정 만들기
 https://vl0011.tistory.com/2
 
+### Azure cli 설치
+https://docs.microsoft.com/ko-kr/cli/azure/install-azure-cli-macos?view=azure-cli-latest
+
+### Azure cli 설치 및 세팅 Valgrind 설치
+https://ke-fan.me/posts/40077/
+
+#### 리전 선택시 국가별 명령어
+https://github.com/Azure/azure-cli/issues/1520
