@@ -158,20 +158,36 @@ BUFFER_SIZE 9999 :
 [OK]
 
 ==========================================
+=========== GNL BONUS TESTS ==============
+==========================================
+BUFFER_SIZE 2 :
+[OK]
+BUFFER_SIZE 3 :
+[OK]
+BUFFER_SIZE 1 :
+[OK]
+BUFFER_SIZE 42 :
+[OK]
+BUFFER_SIZE 9999 :
+[OK]
+
+==========================================
 =============== HUGE TESTS ===============
 ==========================================
 GNL :
+[OK]
+GNL BONUS :
 [OK]
 
 ==========================================
 =============== THE END ==================
 ==========================================
 
-Stdin & leaks can be tested with runSTDIN+LEAKS.sh
-Dev/random can be tested with runDEV_RANDOM.sh
+Stdin & leaks can be tested with runSTDIN+LEAKS.sh and bonusrunSTDIN+LEAKS.sh
+Dev/random can be tested with runDEV_RANDOM.sh and bonusrunDEV_RANDOM.sh
 		>> The normal respond is an infinite loop of random characters
 
 If you get KO on a test you can :
- - Run the specific test (ex : bash run0.sh if you have KO on test with buffer 0)
+ - Run the specific test (ex : bash bonusrun0.sh if you have KO on bonus test with buffer 0)
  - Check the 'diff.txt' file
 ~~~
