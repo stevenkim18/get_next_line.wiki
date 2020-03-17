@@ -142,3 +142,36 @@ BUFFER_SIZE = 4096 OK
 
 ## 42TESTERS-GNL
 https://github.com/Mazoise/42TESTERS-GNL
+~~~
+==========================================
+============== GNL TESTS =================
+==========================================
+BUFFER_SIZE 2 :
+[OK]
+BUFFER_SIZE 3 :
+[OK]
+BUFFER_SIZE 1 :
+[OK]
+BUFFER_SIZE 42 :
+[OK]
+BUFFER_SIZE 9999 :
+[OK]
+
+==========================================
+=============== HUGE TESTS ===============
+==========================================
+GNL :
+[OK]
+
+==========================================
+=============== THE END ==================
+==========================================
+
+Stdin & leaks can be tested with runSTDIN+LEAKS.sh
+Dev/random can be tested with runDEV_RANDOM.sh
+		>> The normal respond is an infinite loop of random characters
+
+If you get KO on a test you can :
+ - Run the specific test (ex : bash run0.sh if you have KO on test with buffer 0)
+ - Check the 'diff.txt' file
+~~~
