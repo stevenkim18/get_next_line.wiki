@@ -1,9 +1,9 @@
-* [GNL Lover](GNL-lover)
+* [GNL Lover](#GNL-lover)
 *
 *
 *
 
-## GNL lover
+## #GNL lover
 https://github.com/charMstr/GNL_lover
 ~~~
 	building with main: 			mains/main.c
