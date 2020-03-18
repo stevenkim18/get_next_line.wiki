@@ -1,4 +1,4 @@
-* [GNL Lover](gnl lover)
+* [GNL Lover](gnl-lover)
 *
 *
 *
