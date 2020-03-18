@@ -1,9 +1,9 @@
 * [GNL Lover](#GNL-lover)
-*
-*
-*
+* [GNL killer](#GNL-killer)
+* [42TESTERS-GNL](#42TESTERS-GNL)
+* [gnl-war-machine](#gnl-war-machine)
 
-## #GNL lover
+## GNL lover
 https://github.com/charMstr/GNL_lover
 ~~~
 	building with main: 			mains/main.c
