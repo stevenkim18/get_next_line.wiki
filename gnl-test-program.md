@@ -2,6 +2,7 @@
 * [GNL killer](#GNL-killer)
 * [42TESTERS-GNL](#42TESTERS-GNL)
 * [gnl-war-machine](#gnl-war-machine) --> 메모리 누수까지 확인 가능
+* https://github.com/Hellio404/Get_Next_Line_Tester
 
 ## GNL lover
 https://github.com/charMstr/GNL_lover
