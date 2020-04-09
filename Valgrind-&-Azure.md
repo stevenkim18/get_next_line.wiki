@@ -14,3 +14,19 @@ https://ke-fan.me/posts/40077/
 
 #### 리전 선택시 국가별 명령어
 https://github.com/Azure/azure-cli/issues/1520
+
+## 클러스터 맥에서 설치하기
+~~~
+rm -rf $HOME/.brew && git clone --depth=1 https://github.com/Homebrew/brew $HOME/.brew && echo 'export PATH=$HOME/.brew/bin:$PATH' >> $HOME/.zshrc && source $HOME/.zshrc && brew update
+~~~
+
+~~~
+~xcode ~~ --install
+~~~
+
+~~~
+brew install --HEAD https://raw.githubusercontent.com/sowson/valgrind/master/valgrind.rb
+~~~
+
+#### 참고
+https://42born2code.slack.com/archives/CU6MTFBNH/p1586401272170000
